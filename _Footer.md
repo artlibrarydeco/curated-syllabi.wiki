@@ -1,0 +1,1 @@
+**_A Curated Syllabi_** is an African American series created and published by ART | library deco, dedicated to Black women writers and writers that are artists. Visit here: [A Curated Syllabi](https://artlibrarydecocuratedsyllabi.wordpress.com/about/)
