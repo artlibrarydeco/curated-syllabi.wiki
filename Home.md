@@ -1,6 +1,6 @@
 Welcome to the curated-syllabi wiki!
 
-_A Curated Syllabi_ is an African American series created and published by ART | library deco, dedicated to Black women writers and writers that are artists. Each syllabi is designed to help students, faculty, and life-long learners become more familiarized with the work of each noted African American writer featured in the curation. Each issue is tailored to the writer’s spirit, has a comprehensive syllabus as a guide about their work, and features creative nostalgia. The curated series is published quarterly.
+_**A Curated Syllabi**_ is an African American series created and published by ART | library deco, dedicated to Black women writers and writers that are artists. Each syllabi is designed to help students, faculty, and life-long learners become more familiarized with the work of each noted African American writer featured in the curation. Each issue is tailored to the writer’s spirit, has a comprehensive syllabus as a guide about their work, and features creative nostalgia. The curated series is published quarterly.
 
 **Manifesto**
 
